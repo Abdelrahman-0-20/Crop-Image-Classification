@@ -1,4 +1,4 @@
-# 🌾 Crop Image Classification — End-to-End PyTorch + Streamlit
+#  Crop Image Classification — End-to-End PyTorch + Streamlit
 
 An end-to-end data-science project that classifies **30 agricultural crop types** from
 images using **PyTorch transfer learning**, served through a **Streamlit** app.
@@ -15,7 +15,7 @@ src/evaluation ──► artifacts/reports/      src/inference/predictor.py
    metrics + plots                              CropClassifier
                                                        │
                                                        ▼
-                                            app/streamlit_app.py  🔍
+                                            app/streamlit_app.py  
                                             packaging/ (desktop launcher)
 ```
 
@@ -80,7 +80,7 @@ scripts/
   train.py              # end-to-end training CLI
   evaluate.py           # test-set evaluation CLI
 app/
-  streamlit_app.py      # 🔍 Classify | 📁 Batch | ℹ️ Model Card
+  streamlit_app.py      #  Classify |  Batch |  Model Card
 packaging/
   launch_desktop.py     # desktop launcher (streamlit + webview/browser)
   README.md             # desktop distribution decision record
