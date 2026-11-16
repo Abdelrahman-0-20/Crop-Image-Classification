@@ -9,11 +9,13 @@ __pycache__/
 venv/
 env/
 
-# Generated artifacts — model weights and logs stay out of git;
-# the evaluation reports (JSON + plots) ARE tracked for the README.
+# Generated artifacts — model weights and logs stay out of git by default;
+# the evaluation reports (JSON + plots) and the trained checkpoint ARE
+# tracked: reports for the README, the .pth so the deployed app on
+# Streamlit Community Cloud has a model to load.
 artifacts/*
 !artifacts/reports/
-*.pth
+!artifacts/best_model.pth
 *.pt
 .cache/
 

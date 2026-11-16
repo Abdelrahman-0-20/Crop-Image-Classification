@@ -1,9 +1,11 @@
 # Crop Image Classification — dependencies
-# CPU-only PyTorch is recommended for this small dataset:
-#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# CPU-only wheels: PyPI's default torch is a ~2GB CUDA build that would time
+# out on Streamlit Community Cloud. The extra index serves +cpu wheels, which
+# pip prefers (PEP 440: 2.x+cpu sorts above 2.x), on cloud AND locally.
+--extra-index-url https://download.pytorch.org/whl/cpu
 torch>=2.3
 torchvision>=0.18
-streamlit>=1.36
+streamlit>=1.50
 pandas>=2.0
 numpy>=1.26
 pillow>=10.0

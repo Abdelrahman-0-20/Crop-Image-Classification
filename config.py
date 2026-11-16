@@ -32,7 +32,13 @@ SPLIT_PATH = ARTIFACTS_DIR / "split.json"
 RUN_METADATA_PATH = ARTIFACTS_DIR / "run_metadata.json"
 
 for _d in (ARTIFACTS_DIR, REPORTS_DIR, LOGS_DIR):
-    _d.mkdir(parents=True, exist_ok=True)
+    try:
+        _d.mkdir(parents=True, exist_ok=True)
+    except OSError:
+        # Read-only filesystem (e.g. some cloud hosts): inference only needs
+        # to READ MODEL_PATH, and training is not run there — never crash
+        # at import time just because a log directory cannot be created.
+        pass
 
 
 def bootstrap_sys_path() -> Path:
