@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Generated artifacts — model weights and logs stay out of git;
+# the evaluation reports (JSON + plots) ARE tracked for the README.
+artifacts/*
+!artifacts/reports/
+*.pth
+*.pt
+.cache/
+
+# Notebooks / OS noise
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Packaging output
+dist/
+build/
+*.spec.bak
